@@ -1,0 +1,130 @@
+* {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  margin: 0px 0px;
+  background-color: #d2d6d7;
+}
+header {
+  background-color: #222f3f;
+}
+
+.logo {
+  background-color: #222f3f;
+  width: 150px;
+  padding-left: 35px;
+  padding-top: 20px;
+  padding-bottom: 10px;
+}
+nav {
+  background-color: #364758;
+  padding: 10px;
+  padding-left: 22px;
+}
+.nav-links {
+  color: white;
+  margin-left: 15px;
+  font-size: 1.5rem;
+  text-decoration: none;
+}
+main {
+  margin: 3vh;
+}
+.orange-box {
+  padding: 10px;
+  background-color: #f56600;
+  text-align: center;
+  color: white;
+  font-size: 1.2rem;
+}
+
+section {
+  background-color: #2f6d5e;
+  padding: 30px;
+  color: white;
+  background-image: url(../images/bg-image.png);
+  background-size: 93%;
+}
+
+h1 {
+  text-align: center;
+  padding-top: 30px;
+  margin-bottom: 10px;
+}
+h2 {
+  text-align: center;
+}
+
+.left-alignment {
+  text-align: left;
+  padding-left: 35px;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.style-p {
+  text-align: center;
+  font-size: 1.5rem;
+}
+.sizing-p {
+  margin-bottom: 40px;
+  margin-top: 0px;
+  font-weight: bold;
+}
+
+.shop {
+  font-size: 1.1rem;
+  color: rgb(14, 128, 128);
+  font-weight: bold;
+  text-decoration: none;
+  padding-left: 20px;
+}
+
+.boxes {
+  background-color: white;
+  padding-bottom: 15px;
+  border: solid 1px #dee1e3;
+  line-height: 1.7;
+  border-radius: 4px;
+  text-align: center;
+  margin-bottom: 15px;
+  margin-top: 30px;
+}
+.in-box {
+  display: inline-block;
+  max-width: 22%;
+  height: 500px;
+  object-fit: cover;
+  border-radius: 20px;
+  margin-inline: 20px;
+  box-shadow: 10px 12px 15px 12px #dde1e4;
+}
+article {
+  margin-top: 40px;
+}
+.picture {
+  max-width: 100%;
+}
+
+footer {
+  background-color: #222f3f;
+  text-align: center;
+  padding: 100px;
+}
+
+footer img {
+  width: 15%;
+}
+
+.backto {
+  background-color: #364758;
+  text-align: center;
+  font-size: 1.1rem;
+  padding: 20px;
+}
+
+.backto a {
+  color: white;
+  font-weight: bold;
+}
